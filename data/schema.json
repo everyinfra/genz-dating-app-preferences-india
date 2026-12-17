@@ -1,0 +1,78 @@
+{
+  "repo": "genz-dating-app-preferences-india",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "GenZ_DatingApp_Data.parquet",
+      "rows": 500,
+      "bytes": 7573,
+      "columns": [
+        {
+          "column": "User_ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Age",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Education",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Occupation",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Primary_App",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Secondary_Apps",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Usage_Frequency",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Daily_Usage_Time",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Reason_for_Using",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Satisfaction",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Challenges",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Desired_Features",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Preferred_Communication",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Partner_Priorities",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 500
+    }
+  ]
+}
